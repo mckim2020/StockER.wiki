@@ -3,23 +3,48 @@ Welcome to the stockER wiki!
 ![](https://miro.medium.com/max/1050/1*5HA3lTFOGyc5TCi4uDCHlw.png)
 *Added one more convolution layer and fully connected layer, each.
 
+***
+
 # Various Sets
 1. Training Set: Used to train the model
+
 2. Test Set: Used for test 
+
 3. Validation Set: Used before test(validation check)
+
+***
 
 # Training Strategies
 1. k-fold Cross-Validation 
+
 
 2. LOOCV(Leave-One-Out Cross Validation): 
 * Advantage: Less bias
 * Disadvantage: Too many calculations (NFL) 
 
+
 3. Bootstrapping: sampling randomly from set D to D', m times. (n(D) = n(D') = m) 
 * So-called, out of bag prediction(~36.8% may not be sampled --> used for the testing phase, not training)
 * Used if data set is hard to classify into groups & fewer data sets
+
 
 4. Recall and Precision
 * Precision: True Positive / (True Positive + False Positive): 양성이라 판정했을 때의 진짜 양성일 능력
 * Recall: True Positive / (True Positive + False Negative): 양성을 양성이라 할 능력
 
+![](https://miro.medium.com/max/1200/1*qj6yXPkeriol50jQ4AKv8Q.png)
+[PR_Graph](https://towardsdatascience.com/gaining-an-intuitive-understanding-of-precision-and-recall-3b9df37804a7)
+PR Graph's Area under P and R may be the discrimination factor but uses an F1 rate instead. 
+
+
+5. Bias-Variance-Decomposition
+![](https://rasbt.github.io/mlxtend/user_guide/evaluate/bias_variance_decomp_files/varianceplot.png)
+* Error = bias**2 + var + eps(noise) 
+
+
+6. t검정 내용 추가 요망
+
+***
+
+# Linear Models
+1. 
