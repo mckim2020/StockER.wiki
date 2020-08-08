@@ -38,13 +38,16 @@ PR Graph's Area under P and R may be the discrimination factor but uses an F1 ra
 
 
 5. Bias-Variance-Decomposition
+[BVD_explanation ](http://rasbt.github.io/mlxtend/user_guide/evaluate/bias_variance_decomp/)
 ![](https://rasbt.github.io/mlxtend/user_guide/evaluate/bias_variance_decomp_files/varianceplot.png)
 * Error = bias**2 + var + eps(noise) 
 
 
-6. t검정 내용 추가 요망
+6. t검정 내용 추가 요망...
 
 ***
 
 # Linear Models
-1. 
+**Definition: finding W and B for f(x) = Wx + B ~ y where y is the answer.<br />
+Projection onto the hyperplane <-> least square method <-> Euclidian distance minimization **
+
