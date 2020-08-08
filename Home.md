@@ -48,6 +48,21 @@ PR Graph's Area under P and R may be the discrimination factor but uses an F1 ra
 ***
 
 # Linear Models
-**Definition: finding W and B for f(x) = Wx + B ~ y where y is the answer.<br />
-Projection onto the hyperplane <-> least square method <-> Euclidian distance minimization **
+**Projection onto the hyperplane <-> least square method <-> Euclidian distance minimization **
+
+1. Multivariable Linear Regression: Least Square Method <-> Projection onto a hyperplane in Euclidian space
+f(x) = Wx + B ~ y
+
+2. Log Linear Regression: 
+f(x) = Wx + B ~ ln(y)
+
+3.Logisitic Regression: Uses sigmoid function as a surrogate function of unit step function
+f(x) = Wx + B ~ ln(y/(1-y)) 
+* W and B determined easily by Maximum Likelihood Theorem
+
+
+# LDA - Linear Discriminant Analysis: Minimizing the covariance of smaple sets
+1. LMM(Lagrange Multiplier Method)
+2. SVD(Singular Value Decomposition)
+3. GRQ(Generalized Rayleigh Quotient) 
 
