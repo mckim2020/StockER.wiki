@@ -66,3 +66,19 @@ f(x) = Wx + B ~ ln(y/(1-y))
 2. SVD(Singular Value Decomposition)
 3. GRQ(Generalized Rayleigh Quotient) 
 
+
+# Class Imbalance 
+Too much positive or negative value compared to a negative and positive value, respectively <br />
+Thus,<br />
+1. change system's threshold --> Rescaling method 
+
+2. Undersampling: getting rid of too much data
+
+3. Oversampling: adding data
+
+
+#MULTILABEL LEARNING???
+
+***
+
+dddd
